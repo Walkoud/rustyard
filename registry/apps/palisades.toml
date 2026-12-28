@@ -1,6 +1,6 @@
 name = "Palisades"
 repository = "https://github.com/Walkoud/Palisades"
-description = "Windows desktop customization suite: shortcut containers and edge curtains, Android-style folder portals, desktop gadgets, a taskbar Now Playing bar, a Dynamic Island, procedural Ambient scenes, macros and themes."
+description = "Windows desktop customization suite written in Rust: shortcut containers and edge curtains, Android-style folder portals, desktop gadgets, a taskbar Now Playing bar, a Dynamic Island, procedural Ambient scenes, macros and themes."
 category = "system"
 icon = "https://raw.githubusercontent.com/Walkoud/Palisades/main/assets/logo.png"
 gui = true
